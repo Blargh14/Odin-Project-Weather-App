@@ -1,0 +1,49 @@
+p {
+    margin: 0;
+}
+
+#week-forecast {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.day {
+    width: 200px;
+    height: 200px;
+    border: solid 3px black;
+    position: relative;
+    margin: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.partially-cloudy {
+    background-color: rgb(201, 235, 248);
+}
+
+.rain-partially-cloudy {
+    background-color: rgb(87, 151, 179);
+}
+
+.clear {
+    background-color: skyblue;
+}
+
+.rain-overcast {
+    background-color: rgb(56, 81, 90);
+}
+
+.snow-rain-freezing-drizzlefreezing-rain-overcast {
+    background-color: rgb(175, 191, 197);
+}
+
+.snow-overcast {
+    background-color: rgb(235, 235, 235);
+}
+
+.overcast {
+    background-color: rgb(116, 118, 119);
+}
